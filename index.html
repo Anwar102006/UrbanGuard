@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanGuard - AI-Powered Violence Detection for Smart Cities</title>
+    <meta name="description"
+        content="UrbanGuard: Intelligent Deep Learning Model for Violence Detection and Recognition in Smart Cities using advanced CNN and RNN technologies">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 5L5 15V25L20 35L35 25V15L20 5Z" stroke="url(#logo-gradient)" stroke-width="2"
+                            fill="none" />
+                        <circle cx="20" cy="20" r="5" fill="url(#logo-gradient)" />
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="5" y1="5" x2="35" y2="35">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#8b5cf6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">UrbanGuard</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#detection" class="nav-link">Detection</a>
+                <a href="#dashboard" class="nav-link">Dashboard</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <button class="nav-cta">Get Started</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    AI-Powered Smart City Solution
+                </div>
+                <h1 class="hero-title">
+                    UrbanGuard: Intelligent Deep Learning Model for
+                    <span class="gradient-text">Violence Recognition in Smart Cities</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Advanced deep learning model combining CNN and RNN technologies to detect and recognize violence in
+                    real-time, making urban environments safer and more secure.
+                </p>
+                <div class="hero-cta-group">
+                    <button class="btn-primary" onclick="scrollToSection('detection')">
+                        <span>Start Detection</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <button class="btn-secondary">
+                        <span>View Demo</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">99.2%</span>
+                        <span class="stat-label">Accuracy</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">
+                            <50ms< /span>
+                                <span class="stat-label">Response Time</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">24/7</span>
+                        <span class="stat-label">Monitoring</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="card-glow"></div>
+                    <img src="hero_detection_visual.png" alt="Violence Detection System" id="hero-image">
+                    <div class="detection-overlay">
+                        <div class="detection-status">
+                            <div class="status-indicator"></div>
+                            <span>Real-time Analysis Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Advanced Detection Capabilities</h2>
+                <p class="section-subtitle">Powered by state-of-the-art deep learning architecture</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" />
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" />
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Deep Learning CNN</h3>
+                    <p class="feature-description">Convolutional Neural Networks for spatial feature extraction and
+                        pattern recognition in image frames.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Real-Time Processing</h3>
+                    <p class="feature-description">Process video streams in real-time with sub-50ms latency for
+                        immediate threat detection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" />
+                            <path d="M21 12V19C21 20.1 20.1 21 19 21H5C3.9 21 3 20.1 3 19V5C3 3.9 3.9 3 5 3H16"
+                                stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">High Accuracy</h3>
+                    <p class="feature-description">99.2% accuracy rate with minimal false positives through advanced
+                        model training.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22Z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Temporal Analysis</h3>
+                    <p class="feature-description">RNN-based temporal sequence analysis for understanding context across
+                        video frames.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                                stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Alerts</h3>
+                    <p class="feature-description">Intelligent notification system with severity classification and
+                        automatic escalation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M9 3V21M15 3V21M3 9H21M3 15H21" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Analytics Dashboard</h3>
+                    <p class="feature-description">Comprehensive analytics with historical data, trends, and actionable
+                        insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detection Section -->
+    <section id="detection" class="detection-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Upload & Analyze</h2>
+                <p class="section-subtitle">Upload images or videos for instant violence detection analysis</p>
+            </div>
+            <div class="detection-container">
+                <div class="upload-area">
+                    <div class="upload-box" id="uploadBox">
+                        <div class="upload-content">
+                            <div class="upload-icon">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                    <path d="M32 8V40M32 8L20 20M32 8L44 20" stroke="url(#upload-gradient)"
+                                        stroke-width="3" stroke-linecap="round" />
+                                    <path d="M8 40V52C8 54.2 9.8 56 12 56H52C54.2 56 56 54.2 56 52V40"
+                                        stroke="url(#upload-gradient)" stroke-width="3" stroke-linecap="round" />
+                                    <defs>
+                                        <linearGradient id="upload-gradient" x1="8" y1="8" x2="56" y2="56">
+                                            <stop offset="0%" stop-color="#6366f1" />
+                                            <stop offset="100%" stop-color="#8b5cf6" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h3 class="upload-title">Drag & Drop Files Here</h3>
+                            <p class="upload-subtitle">or click to browse</p>
+                            <p class="upload-info">Supports: JPG, PNG, MP4, AVI (Max 50MB)</p>
+                            <input type="file" id="fileInput" accept="image/*,video/*" multiple hidden>
+                        </div>
+                        <div class="upload-preview" id="uploadPreview"></div>
+                    </div>
+                    <div class="upload-actions">
+                        <button class="btn-analyze" id="analyzeBtn" disabled>
+                            <span>Analyze for Violence</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 2V18M10 18L16 12M10 18L4 12" stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="results-area" id="resultsArea">
+                    <div class="results-placeholder">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                            <circle cx="60" cy="60" r="50" stroke="#374151" stroke-width="2" stroke-dasharray="4 4" />
+                            <path d="M60 30V60L80 80" stroke="#374151" stroke-width="2" />
+                        </svg>
+                        <h3>Analysis Results</h3>
+                        <p>Upload and analyze files to see detection results</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Real-Time Dashboard</h2>
+                <p class="section-subtitle">Monitor and analyze violence detection metrics</p>
+            </div>
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3>Detection Overview</h3>
+                        <span class="card-period">Last 24 Hours</span>
+                    </div>
+                    <div class="metrics-row">
+                        <div class="metric">
+                            <span class="metric-label">Total Scans</span>
+                            <span class="metric-value">1,247</span>
+                            <span class="metric-change positive">+12%</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Threats Detected</span>
+                            <span class="metric-value">23</span>
+                            <span class="metric-change negative">-5%</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Accuracy Rate</span>
+                            <span class="metric-value">99.2%</span>
+                            <span class="metric-change positive">+0.3%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3>Recent Alerts</h3>
+                        <button class="view-all-btn">View All</button>
+                    </div>
+                    <div class="alerts-list">
+                        <div class="alert-item high">
+                            <div class="alert-icon"></div>
+                            <div class="alert-info">
+                                <span class="alert-title">High Severity Incident</span>
+                                <span class="alert-time">2 minutes ago</span>
+                            </div>
+                            <span class="alert-badge">High</span>
+                        </div>
+                        <div class="alert-item medium">
+                            <div class="alert-icon"></div>
+                            <div class="alert-info">
+                                <span class="alert-title">Suspicious Activity</span>
+                                <span class="alert-time">15 minutes ago</span>
+                            </div>
+                            <span class="alert-badge">Medium</span>
+                        </div>
+                        <div class="alert-item low">
+                            <div class="alert-icon"></div>
+                            <div class="alert-info">
+                                <span class="alert-title">Anomaly Detected</span>
+                                <span class="alert-time">1 hour ago</span>
+                            </div>
+                            <span class="alert-badge">Low</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-card chart-card">
+                    <div class="card-header">
+                        <h3>Detection Trends</h3>
+                        <div class="chart-legend">
+                            <span class="legend-item"><span class="legend-dot blue"></span>Scans</span>
+                            <span class="legend-item"><span class="legend-dot red"></span>Threats</span>
+                        </div>
+                    </div>
+                    <div class="chart-container" id="trendChart">
+                        <!-- Chart will be rendered here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About UrbanGuard</h2>
+                    <p class="about-description">
+                        UrbanGuard is an intelligent deep learning model designed for violence detection and recognition
+                        in smart cities. Our system combines advanced Convolutional Neural Networks (CNN) for spatial
+                        feature extraction with Recurrent Neural Networks (RNN) for temporal sequence analysis.
+                    </p>
+                    <p class="about-description">
+                        Published in the Journal of Emerging Technologies and Innovative Research (JETIR), our research
+                        demonstrates accurate and real-time violence detection capabilities, helping create safer urban
+                        environments through AI-powered surveillance.
+                    </p>
+                    <div class="research-info">
+                        <div class="info-item">
+                            <span class="info-label">Journal:</span>
+                            <span class="info-value">JETIR</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">ISSN:</span>
+                            <span class="info-value">2349-5162</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Year:</span>
+                            <span class="info-value">2014</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="research_documentation.png" alt="Research Paper" id="research-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>UrbanGuard</h3>
+                    <p>AI-Powered Violence Detection for Smart Cities</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <a href="#detection">Detection</a>
+                    <a href="#dashboard">Dashboard</a>
+                    <a href="#about">About</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Research</h4>
+                    <a href="#">JETIR Journal</a>
+                    <a href="#">Documentation</a>
+                    <a href="#">Publications</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <a href="#">Support</a>
+                    <a href="#">Partnership</a>
+                    <a href="#">Careers</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 UrbanGuard. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

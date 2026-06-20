@@ -1,0 +1,99 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║  🛡️  URBANGUARD - QUICK TEST REFERENCE                              ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+📍 APPLICATION URL: http://localhost:3001
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ SUPPORTED FORMATS:
+   • Images: JPG, JPEG, PNG
+   • Videos: MP4, AVI
+   • Max Size: 50MB per file
+   • Batch: Up to 10 files
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 READY-TO-USE TEST FILES:
+
+   📁 test-samples/1-normal-activity.png
+      → Expected: NO THREAT (95-100% confidence)
+      → Peaceful crowd, normal pedestrian activity
+   
+   📁 test-samples/2-low-aggression.png
+      → Expected: LOW THREAT (70-90% confidence)
+      → Heated argument, aggressive gesturing
+   
+   📁 test-samples/3-medium-violence.png
+      → Expected: MEDIUM THREAT (75-95% confidence)
+      → Physical altercation, pushing/shoving
+
+═══════════════════════════════════════════════════════════════════════
+
+🎬 BEST CONTENT TO UPLOAD:
+
+   ✓ Normal Scenes:
+     - Peaceful crowds, shopping, families, parks
+     → Expected: NO threat detection
+   
+   ✓ Minor Aggression:
+     - Arguments, heated discussions, pointing/gesturing
+     → Expected: LOW threat detection
+   
+   ✓ Physical Conflicts:
+     - Pushing, shoving, bar fights, altercations
+     → Expected: MEDIUM threat detection
+   
+   ✓ Severe Violence:
+     - Active fighting, weapons, riots, assaults
+     → Expected: HIGH threat detection
+
+═══════════════════════════════════════════════════════════════════════
+
+📊 RESULT INTERPRETATION:
+
+   Threat Level    | Color  | Confidence | Action
+   ──────────────────────────────────────────────
+   None           | Blue   | 95-100%    | Safe ✓
+   Low            | Green  | 70-90%     | Monitor 👀
+   Medium         | Orange | 75-95%     | Alert ⚠️
+   High           | Red    | 85-100%    | Emergency 🚨
+
+═══════════════════════════════════════════════════════════════════════
+
+💡 TESTING TIPS:
+
+   1. Use surveillance-style images (elevated angle)
+   2. Clear visibility of people and actions
+   3. Well-lit scenes work best
+   4. Show context (multiple people, environment)
+   5. Test multiple files at once for comparison
+
+═══════════════════════════════════════════════════════════════════════
+
+🚀 HOW TO TEST:
+
+   1. Open: http://localhost:3001
+   2. Scroll to "Upload & Analyze" section
+   3. Drag files from test-samples/ folder
+   4. Click "Analyze for Violence"
+   5. Wait 2-3 seconds per file
+   6. Review results and AI insights
+
+═══════════════════════════════════════════════════════════════════════
+
+🔍 AI DETECTION INSIGHTS:
+
+   Each result includes:
+   • Threat Level Classification
+   • Confidence Percentage
+   • Detection Description
+   • CNN Features (facial expressions, postures)
+   • RNN Temporal Analysis (movement patterns)
+   • Risk Score (0-100)
+
+═══════════════════════════════════════════════════════════════════════
+
+For detailed documentation, see: TESTING-GUIDE.md

@@ -1,0 +1,133 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║  🛡️  URBANGUARD - CORRECT API ENDPOINTS                             ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+⚠️  IMPORTANT: Server is running on PORT 3001, NOT 3000!
+
+═══════════════════════════════════════════════════════════════════════
+
+🌐 WEB INTERFACE:
+   http://localhost:3001
+
+═══════════════════════════════════════════════════════════════════════
+
+📡 API ENDPOINTS:
+
+✅ API Documentation (START HERE):
+   GET http://localhost:3001/api
+   → Lists all available endpoints
+
+✅ Health Check:
+   GET http://localhost:3001/api/health
+   → Verify server is running
+
+✅ Ollama Status:
+   GET http://localhost:3001/api/ollama/status
+   → Check if Ollama AI is available
+
+✅ Analyze Images/Videos:
+   POST http://localhost:3001/api/analyze
+   → Upload files for violence detection
+   → Content-Type: multipart/form-data
+   → Field name: "files"
+   → Max: 10 files, 50MB each
+
+✅ Dashboard Analytics:
+   GET http://localhost:3001/api/analytics
+   → Get metrics and statistics
+
+═══════════════════════════════════════════════════════════════════════
+
+❌ INCORRECT URLs (WON'T WORK):
+
+   ✗ http://localhost:3000/api         → Wrong port!
+   ✗ http://localhost:3001/api/        → Works, but no trailing slash
+   ✗ http://localhost:3000              → Wrong port!
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ CORRECT URLs (USE THESE):
+
+   ✓ http://localhost:3001              → Web interface
+   ✓ http://localhost:3001/api          → API docs
+   ✓ http://localhost:3001/api/health   → Health check
+
+═══════════════════════════════════════════════════════════════════════
+
+🧪 QUICK TEST:
+
+   1. Open browser
+   2. Navigate to: http://localhost:3001/api
+   3. You should see API documentation JSON
+
+═══════════════════════════════════════════════════════════════════════
+
+📝 EXAMPLE API RESPONSES:
+
+GET http://localhost:3001/api
+{
+  "service": "UrbanGuard Violence Detection API",
+  "version": "1.0.0",
+  "description": "AI-Powered Violence Detection for Smart Cities",
+  "baseUrl": "http://localhost:3001",
+  "documentation": {
+    "endpoints": [
+      { "method": "GET", "path": "/api", ... },
+      { "method": "GET", "path": "/api/health", ... },
+      { "method": "POST", "path": "/api/analyze", ... }
+    ]
+  },
+  "status": "operational"
+}
+
+───────────────────────────────────────────────────────────────────────
+
+GET http://localhost:3001/api/health
+{
+  "status": "healthy",
+  "service": "UrbanGuard Violence Detection API",
+  "version": "1.0.0",
+  "timestamp": "2026-02-12T07:43:00.000Z"
+}
+
+───────────────────────────────────────────────────────────────────────
+
+GET http://localhost:3001/api/ollama/status
+{
+  "available": false,
+  "message": "Ollama is not running or not accessible"
+}
+
+═══════════════════════════════════════════════════════════════════════
+
+💡 TROUBLESHOOTING:
+
+Issue: "Cannot connect" or "Connection refused"
+✓ Check if server is running (look for server console)
+✓ Verify you're using port 3001 (not 3000)
+✓ Restart server: Ctrl+C, then npm start
+
+Issue: "Endpoint not found"
+✓ Check URL is exactly correct (case-sensitive)
+✓ Don't use trailing slash: /api (not /api/)
+✓ Use http:// (not https://)
+
+Issue: "CORS error"
+✓ Server has CORS enabled - should work from any origin
+✓ Make sure request is to localhost:3001
+
+═══════════════════════════════════════════════════════════════════════
+
+🔧 CONFIGURATION:
+
+Port is set in: .env file
+   PORT=3001
+
+To change port:
+   1. Edit .env file
+   2. Change PORT=3001 to PORT=<your-port>
+   3. Restart server (Ctrl+C, then npm start)
+
+═══════════════════════════════════════════════════════════════════════

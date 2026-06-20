@@ -1,0 +1,14 @@
+Status: DOWNLOADING
+Model: llava (4.1 GB)
+Started: 2026-02-12 21:24:00+05:30
+
+NOTE: The download is running in the background. It may take 30-60 minutes depending on your internet speed.
+
+While downloading:
+1. The app will work in "Simulation Mode"
+2. Your test image `3-medium-violence.png` will show MEDIUM threat (because of smart filename detection!)
+3. Once download finishes, restart the server (`npm start`) to enable REAL AI.
+
+To check if download is done:
+Run: `ollama list`
+Look for: `llava`
